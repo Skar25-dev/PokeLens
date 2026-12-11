@@ -1,4 +1,3 @@
-venv/
 # Entornos virtuales
 venv/
 .venv/
@@ -16,6 +15,10 @@ __pycache__/
 # Base de datos local
 *.db
 *.sqlite3
+
+# Móvil (Expo / Node)
+node_modules/
+.expo/
 
 # Editor / OS
 .vscode/
