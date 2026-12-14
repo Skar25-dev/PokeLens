@@ -1,24 +1,27 @@
 {
-    "expo": {
-        "name": "PokéLens",
-        "slug": "pokelens",
-        "scheme": "pokelens",
-        "version": "1.0.0",
-        "orientation": "portrait",
-        "userInterfaceStyle": "automatic",
-        "plugins": [
-            [
-                "expo-camera",
-                {
-                    "cameraPermission": "PokéLens necesita acceso a la cámara para escanear tus cartas."
-                }
-            ]
-        ],
-        "ios": {
-            "supportsTablet": true
-        },
-        "android": {
-            "package": "com.pokelens.app"
+  "expo": {
+    "name": "PokéLens",
+    "slug": "pokelens",
+    "scheme": "pokelens",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "PokéLens necesita acceso a la cámara para escanear tus cartas."
         }
+      ],
+      "expo-router",
+      "expo-secure-store",
+      "expo-status-bar"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.pokelens.app"
     }
+  }
 }
