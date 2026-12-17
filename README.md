@@ -4,6 +4,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
 ![Expo](https://img.shields.io/badge/Expo-SDK_58-000020.svg)
 ![Gemini](https://img.shields.io/badge/Gemini-2.5_Flash-4285F4.svg)
+![Tests](https://github.com/Skar25-dev/PokeLens/actions/workflows/tests.yml/badge.svg)
 
 App móvil que usa **Inteligencia Artificial** para identificar cartas Pokémon con la cámara y consultar su precio en tiempo real en Cardmarket y TCGPlayer. Gestiona una colección virtual con valoración total desglosada por rareza.
 
