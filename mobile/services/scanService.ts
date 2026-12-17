@@ -1,3 +1,4 @@
+import { File } from "expo-file-system";
 import { apiFetch } from "./api";
 import { ScanResult } from "@/types/card";
 
@@ -7,11 +8,9 @@ import { ScanResult } from "@/types/card";
 export async function scanCard(photoUri: string): Promise<ScanResult> {
     const formData = new FormData();
 
-    formData.append("file", {
-        uri: photoUri,
-        name: "card.jpg",
-        type: "image/jpeg",
-    } as any);
+    // Con el fetch de Expo (SDK 54 o superior) los ficheros se adjuntan con File,
+    // no con el objeto { uri, name, type } de React Native.
+    formData.append("file", new File(photoUri) as any);
 
     return apiFetch<ScanResult>("/scan", {
         method: "POST",

@@ -18,7 +18,9 @@ export function useScanCard() {
             setResult(data);
             return data;
         } catch (e) {
-            const message = e instanceof ApiError ? e.message : "No se pudo conectar con el servidor. Comprueba que el backend está encendido."
+            const message = e instanceof ApiError
+                ? e.message
+                : "No se pudo enviar la foto. Comprueba la conexión y que el backend está encendido.";
             setError(message);
             return null;
         } finally {

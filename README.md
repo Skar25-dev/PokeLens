@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.12+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688.svg)
-![Expo](https://img.shields.io/badge/Expo-SDK_54-000020.svg)
+![Expo](https://img.shields.io/badge/Expo-SDK_58-000020.svg)
 ![Gemini](https://img.shields.io/badge/Gemini-2.5_Flash-4285F4.svg)
 
 App móvil que usa **Inteligencia Artificial** para identificar cartas Pokémon con la cámara y consultar su precio en tiempo real en Cardmarket y TCGPlayer. Gestiona una colección virtual con valoración total desglosada por rareza.
@@ -48,7 +48,7 @@ Valor total de tu colección y desglose por rareza: Common, Rare, Ultra Rare y m
 
 ### 🎴 Detalles de la carta
 Distintos detalles de la carta.
-![Colección](docs/screenshots/collection.png)
+![Colección](docs/screenshots/card_details.png)
 
 ---
 
@@ -122,7 +122,7 @@ pokelens/
 ### Requisitos previos
 
 - Python 3.12+
-- Node.js 20+
+- Node.js 22+
 - App **Expo Go** instalada en el móvil ([Android](https://play.google.com/store/apps/details?id=host.exp.exponent) / [iOS](https://apps.apple.com/app/expo-go/id982107779))
 - API key de Gemini (gratis en https://aistudio.google.com/app/apikey)
 
@@ -174,7 +174,7 @@ Escanea el QR con Expo Go (móvil en la misma WiFi que el PC).
 | Datos de cartas y precios | PokéTCG API |
 | Backend | FastAPI + SQLAlchemy + SQLite |
 | Autenticación | JWT (python-jose) + bcrypt (passlib) |
-| App móvil | Expo SDK 54 + React Native + TypeScript |
+| App móvil | Expo SDK 58 + React Native + TypeScript |
 | Navegación | Expo Router (file-based routing) |
 | Token seguro | expo-secure-store |
 
